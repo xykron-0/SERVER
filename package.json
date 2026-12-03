@@ -1,0 +1,22 @@
+{
+  "name": "mlbb-checker",
+  "version": "1.0.0",
+  "description": "MLBB account checker — CLI + Express server for Railway deployment",
+  "main": "upass.js",
+  "scripts": {
+    "start": "node server.js",
+    "cli": "node upass.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "chrome-remote-interface": "^0.34.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "puppeteer-core": "^26.0.0",
+    "tough-cookie": "^6.1.0",
+    "undici": "^8.14.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
